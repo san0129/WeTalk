@@ -1,0 +1,14 @@
+{
+  "name": "wetalk",
+  "private": true,
+  "scripts": {
+    "dev:frontend": "npm --prefix src/frontend run dev",
+    "dev:backend": "dotnet run --project src/backend/WeTalk.Api",
+    "build:frontend": "npm --prefix src/frontend run build",
+    "build:backend": "dotnet build WeTalk.slnx --configuration Release",
+    "test:frontend": "npm --prefix src/frontend run test",
+    "test:backend": "dotnet test WeTalk.slnx --configuration Release",
+    "build": "npm run build:frontend && npm run build:backend",
+    "test": "npm run test:frontend && npm run test:backend"
+  }
+}

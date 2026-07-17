@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/backend/">
+    <Project Path="src/backend/WeTalk.Api/WeTalk.Api.csproj" />
+    <Project Path="src/backend/WeTalk.Application/WeTalk.Application.csproj" />
+    <Project Path="src/backend/WeTalk.Domain/WeTalk.Domain.csproj" />
+    <Project Path="src/backend/WeTalk.Infrastructure/WeTalk.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/" />
+  <Folder Name="/tests/backend/">
+    <Project Path="tests/backend/WeTalk.Api.Tests/WeTalk.Api.Tests.csproj" />
+  </Folder>
+</Solution>
